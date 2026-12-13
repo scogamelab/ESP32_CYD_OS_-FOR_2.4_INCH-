@@ -1,6 +1,7 @@
 # 🖥️ ESP32 CYD OS v6.0 (For 2.4" Cheap Yellow Display)
 
 A feature-packed, custom mini operating system built from scratch for the **ESP32-2432S024R (CYD 2.4-inch resistive touchscreen)**. Designed with a sleek **Windows 11-inspired UI**, full touch & single-button (`BOOT`) navigation, a built-in C++ code interpreter, AI Assistant, wireless PC/TV/Phone remote, and a 9-game arcade hub.
+<img width="1280" height="720" alt="Photo from 2026-12-13 13-53-08 552609" src="https://github.com/user-attachments/assets/b906802a-9980-452c-802c-0d36bdd90eb8" />
 
 ---
 
@@ -10,6 +11,7 @@ A feature-packed, custom mini operating system built from scratch for the **ESP3
 * **Centered Taskbar & Floating Start Menu:** Quick access to pinned apps, system tray clock (NTP synced), Wi-Fi status, and instant screen lock.
 * **4-Way Screen Rotation:** Supports Landscape, Inverted Landscape, Portrait, and Inverted Portrait with automatic touch calibration.
 * **Customizable Cursor:** Choose from 4 cursor skins (*Arrow, Crosshair, Hand, Spaceship*), 6 colors, and radar spin controls.
+<img width="1280" height="720" alt="Photo from 2026-12-13 13-58-32 395518" src="https://github.com/user-attachments/assets/92d96f27-391f-4024-93cf-74fd47adab8d" />
 
 ### 🎮 CYD Game Hub (9 Built-in Games)
 1. **Geometry Dash v2.5:** 10 official levels with custom difficulty emojis, Demon counter, Bossfight stage, Noclip mode, detailed Icon Kit, 10 unlockable Achievements, a **3-Tab Level Editor** (`BUILD / EDIT / DELETE` with `0.5x–4x` Speed Portals, Color Triggers, Traps, Pads, Deco, StartPos & Playtest), and a secret unlockable **Shark Feeding** mini-game.
@@ -21,6 +23,12 @@ A feature-packed, custom mini operating system built from scratch for the **ESP3
 
 ### 🛠️ Productivity & Pro Utilities
 * **Mini C++ Runner & Editor (`FileC++`):** Write, edit, save, and execute C++ snippets (`iostream` / `ncurses` style) directly on the ESP32 or SD card.
+
+<img width="1280" height="720" alt="Photo from 2026-12-13 16-06-58 719529" src="https://github.com/user-attachments/assets/41f814e6-7ac5-4fda-8b94-97b8c33e6136" />
+
+<img width="1280" height="720" alt="Photo from 2026-12-13 16-07-30 935689" src="https://github.com/user-attachments/assets/8a7c5c23-f166-453c-ab1c-6208f267be3c" />
+
+  
 * **AI Assistant & Wireless Hub (`cyd_hub.py`):** Ask questions via Gemini AI, use the CYD as a wireless trackpad/media remote for Linux/Windows PCs, control Android TV/Phones via ADB, or stream a **Second Monitor** (`320x240`) over Wi-Fi.
 * **Online Music Player:** Background audio streaming via the onboard speaker (`GPIO 26`).
 * **World Clock, Scientific Calculator, Paint Mini, Task Manager & 100% Brightness Screen Flashlight.**
@@ -45,6 +53,10 @@ No stylus? Navigate the entire OS using just the physical **`BOOT`** button:
 | **7x Click** | Toggle **100% White Screen Flashlight** |
 | **8x Click** | Instant Panic Lock Screen |
 | **10x Click** | Rotate Screen (4 orientations) |
+| **15x Click** | secret config |
+
+<img width="1280" height="720" alt="Photo from 2026-12-13 16-09-37 800868" src="https://github.com/user-attachments/assets/42f62ea2-99ef-49fa-80f2-708715028ea2" />
+
 
 *(Hint: Try clicking `BOOT` **15 times** to uncover a hidden customization menu... 🤫)*
 
