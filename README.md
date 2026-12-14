@@ -2,7 +2,8 @@
 
 A feature-packed, custom mini operating system built from scratch for the **ESP32-2432S024R (CYD 2.4-inch resistive touchscreen)**. Designed with a sleek **Windows 11-inspired UI**, full touch & single-button (`BOOT`) navigation, a built-in C++ code interpreter, AI Assistant, wireless PC/TV/Phone remote, and a 9-game arcade hub.
 
-<img width="1280" height="720" alt="Photo from 2026-12-13 13-53-08 552609" src="https://github.com/user-attachments/assets/b906802a-9980-452c-802c-0d36bdd90eb8" />
+<img width="2048" height="921" alt="3w_w_37j" src="https://github.com/user-attachments/assets/42fecf45-a5ff-4eb7-ad96-c6336b8759b1" />
+
 
 ---
 
@@ -13,7 +14,10 @@ A feature-packed, custom mini operating system built from scratch for the **ESP3
 * **4-Way Screen Rotation:** Supports Landscape, Inverted Landscape, Portrait, and Inverted Portrait with automatic touch calibration.
 * **Customizable Cursor:** Choose from 4 cursor skins (*Arrow, Crosshair, Hand, Spaceship*), 6 colors, and radar spin controls.
 
-<img width="1280" height="720" alt="Photo from 2026-12-13 13-58-32 395518" src="https://github.com/user-attachments/assets/92d96f27-391f-4024-93cf-74fd47adab8d" />
+<img width="922" height="2048" alt="Tc5Ri56P" src="https://github.com/user-attachments/assets/165b55c5-903f-4d37-a43f-a5d9cbf5ed32" />
+<img width="922" height="2048" alt="Tc5Ri56P" src="https://github.com/user-attachments/assets/4818b5e5-62f9-4778-acfa-14159d801a77" />
+<img width="2048" height="921" alt="Ie3klng8" src="https://github.com/user-attachments/assets/714b7a35-180f-4d9c-a60c-9ede463fc275" />
+
 
 ### 🎮 CYD Game Hub (9 Built-in Games)
 1. **Geometry Dash v2.5:** 10 official levels with custom difficulty emojis, Demon counter, Bossfight stage, Noclip mode, detailed Icon Kit, 10 unlockable Achievements, a **3-Tab Level Editor** (`BUILD / EDIT / DELETE` with `0.5x–4x` Speed Portals, Color Triggers, Traps, Pads, Deco, StartPos & Playtest), and a secret unlockable **Shark Feeding** mini-game.
@@ -26,12 +30,7 @@ A feature-packed, custom mini operating system built from scratch for the **ESP3
 ### 🛠️ Productivity & Pro Utilities
 * **Mini C++ Runner & Editor (`FileC++`):** Write, edit, save, and execute C++ snippets (`iostream` / `ncurses` style) directly on the ESP32 or SD card.
 
-
-
-
-<img width="1280" height="720" alt="Photo from 2026-12-13 16-06-58 719529" src="https://github.com/user-attachments/assets/41f814e6-7ac5-4fda-8b94-97b8c33e6136" />
-
-
+<img width="922" height="2048" alt="Tc5Ri56P" src="https://github.com/user-attachments/assets/97876619-dc87-4b4d-a255-52b203a3f74c" />
 
 
 <img width="1280" height="720" alt="Photo from 2026-12-13 16-07-30 935689" src="https://github.com/user-attachments/assets/8a7c5c23-f166-453c-ab1c-6208f267be3c" />
@@ -63,8 +62,8 @@ No stylus? Navigate the entire OS using just the physical **`BOOT`** button:
 | **10x Click** | Rotate Screen (4 orientations) |
 | **15x Click** | secret config |
 
+<img width="922" height="2048" alt="x-d5beHp" src="https://github.com/user-attachments/assets/2f88ff0d-2967-4cd9-95b5-215de00c8ad9" />
 
-<img width="1280" height="720" alt="Photo from 2026-12-13 16-09-37 800868" src="https://github.com/user-attachments/assets/42f62ea2-99ef-49fa-80f2-708715028ea2" />
 
 
 *(Hint: Try clicking `BOOT` **15 times** to uncover a hidden customization menu... 🤫)*
